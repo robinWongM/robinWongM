@@ -16,9 +16,9 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-865%20hrs%203%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-866%20hrs%2010%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-653%20hrs%2053%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-656%20hrs%2017%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
@@ -61,49 +61,49 @@ Sunday                   449 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    6 hrs 40 mins       ██████████████░░░░░░░░░░░   54.60 % 
-TypeScript               2 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   22.40 % 
-JavaScript               1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.30 % 
-Markdown                 58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.94 % 
-Vue                      19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
+Other                    7 hrs 31 mins       █████████████░░░░░░░░░░░░   53.05 % 
+TypeScript               3 hrs 20 mins       ██████░░░░░░░░░░░░░░░░░░░   23.60 % 
+JavaScript               1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.73 % 
+Markdown                 58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
+TOML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
 
 🔥 Editors: 
-Claude Code              5 hrs 33 mins       ███████████░░░░░░░░░░░░░░   45.44 % 
-Antigravity Desktop      4 hrs 51 mins       ██████████░░░░░░░░░░░░░░░   39.76 % 
-Codex Vscode             1 hr 29 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
-Codex Exec               19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
-Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+Antigravity Desktop      5 hrs 51 mins       ██████████░░░░░░░░░░░░░░░   41.24 % 
+Claude Code              5 hrs 26 mins       ██████████░░░░░░░░░░░░░░░   38.20 % 
+Codex Vscode             2 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   18.26 % 
+Codex Exec               19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
+Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 💻 Operating System: 
-Mac                      12 hrs 12 mins      █████████████████████████   100.00 % 
+Mac                      14 hrs 10 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 12 mins (100.0%)
+⏱ AI Coding Time: 14 hrs 10 mins (100.0%)
 
-✍️ 387 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 608 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 4,011,705 Input Tokens, 788,621 Output Tokens
+🔤 4,718,140 Input Tokens, 892,632 Output Tokens
 
-💵 $227.16 Estimated AI Cost This Week
+💵 $232.71 Estimated AI Cost This Week
 
-🧠 50 AI Sessions, 117 AI Prompts
+🧠 60 AI Sessions, 134 AI Prompts
 
-Opus                     723 lines           ████████████████████████░   97.97 % 
-GPT                      15 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+Opus                     723 lines           ███████████████████░░░░░░   75.23 % 
+GPT                      238 lines           ██████░░░░░░░░░░░░░░░░░░░   24.77 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 600 characters per prompt
+📄 Detailed Prompter — average 636 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/11/2026 16:46:54 UTC
+ Last Updated on 01/12/2026 16:51:32 UTC
 <!--END_SECTION:waka-->
