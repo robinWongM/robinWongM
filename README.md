@@ -16,9 +16,9 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-870%20hrs%2040%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-872%20hrs%2012%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-662%20hrs%2022%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-665%20hrs%2014%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
 
@@ -26,7 +26,7 @@ Here are some ideas to get you started:
 
 > 📦 213.9 kB Used in GitHub's Storage 
  > 
-> 🏆 1,284 Contributions in the Year 2026
+> 🏆 1,290 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -61,47 +61,47 @@ Sunday                   449 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    5 hrs 17 mins       █████████░░░░░░░░░░░░░░░░   34.67 % 
-Markdown                 3 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   24.09 % 
-TypeScript               2 hrs 38 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
-Kotlin                   1 hr 53 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
-JavaScript               45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
+Other                    6 hrs 10 mins       █████████░░░░░░░░░░░░░░░░   36.27 % 
+Markdown                 2 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.89 % 
+TypeScript               2 hrs 30 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
+Assembly                 2 hrs 28 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.57 % 
+Kotlin                   1 hr 53 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 40 mins       ██████████████░░░░░░░░░░░   56.92 % 
-Codex Vscode             3 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   20.74 % 
-Antigravity Desktop      2 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
-Codex Exec               45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
-Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+Claude Code              9 hrs 29 mins       ██████████████░░░░░░░░░░░   55.76 % 
+Antigravity Desktop      4 hrs 2 mins        ██████░░░░░░░░░░░░░░░░░░░   23.69 % 
+Codex Vscode             3 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.86 % 
+Codex Exec               26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
+Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 💻 Operating System: 
-Mac                      15 hrs 14 mins      █████████████████████████   100.00 % 
+Mac                      17 hrs 1 min        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 14 mins (100.0%)
+⏱ AI Coding Time: 17 hrs 1 min (100.0%)
 
-✍️ 3,995 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 3,807 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 7,155,232 Input Tokens, 1,704,104 Output Tokens
+🔤 7,542,020 Input Tokens, 1,789,339 Output Tokens
 
-💵 $117.84 Estimated AI Cost This Week
+💵 $127.79 Estimated AI Cost This Week
 
-🧠 64 AI Sessions, 146 AI Prompts
+🧠 65 AI Sessions, 174 AI Prompts
 
-Opus                     3,760 lines         ████████████████████████░   94.05 % 
-GPT                      238 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+Opus                     3,582 lines         ████████████████████████░   94.02 % 
+GPT                      228 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   05.98 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,384 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📄 Detailed Prompter — average 1,274 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 04/12/2026 23:38:11 UTC
+ Last Updated on 05/12/2026 22:55:57 UTC
 <!--END_SECTION:waka-->
