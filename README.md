@@ -16,9 +16,9 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-922%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-924%20hrs%206%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-730%20hrs%2046%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-732%20hrs%2049%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -61,49 +61,49 @@ Sunday                   449 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-JavaScript               13 hrs 53 mins      ███████░░░░░░░░░░░░░░░░░░   29.11 % 
-TypeScript               11 hrs 24 mins      ██████░░░░░░░░░░░░░░░░░░░   23.93 % 
-Markdown                 10 hrs 54 mins      ██████░░░░░░░░░░░░░░░░░░░   22.87 % 
-Other                    8 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   18.31 % 
-Swift                    1 hr 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 % 
+JavaScript               14 hrs 20 mins      █████████░░░░░░░░░░░░░░░░   34.68 % 
+TypeScript               8 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
+Other                    8 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   19.69 % 
+Markdown                 7 hrs 38 mins       █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
+Swift                    1 hr 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
 
 🔥 Editors: 
-Codex Vscode             21 hrs 40 mins      ███████████░░░░░░░░░░░░░░   45.72 % 
-Claude Code              20 hrs 56 mins      ███████████░░░░░░░░░░░░░░   44.17 % 
-Antigravity Desktop      3 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
-Codex Exec               1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
-Codex CLI                40 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+Codex Vscode             22 hrs 16 mins      ██████████████░░░░░░░░░░░   54.30 % 
+Claude Code              15 hrs 2 mins       █████████░░░░░░░░░░░░░░░░   36.67 % 
+Antigravity Desktop      3 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+Codex CLI                40 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
+Codex Exec               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 💻 Operating System: 
-Mac                      47 hrs 24 mins      █████████████████████████   100.00 % 
+Mac                      41 hrs 1 min        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 47 hrs 24 mins (100.0%)
+⏱ AI Coding Time: 41 hrs 1 min (100.0%)
 
-✍️ 5,861 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 5,661 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 20,763,419 Input Tokens, 5,717,007 Output Tokens
+🔤 17,481,361 Input Tokens, 4,593,816 Output Tokens
 
-💵 $1030.51 Estimated AI Cost This Week
+💵 $915.53 Estimated AI Cost This Week
 
-🧠 56 AI Sessions, 298 AI Prompts
+🧠 54 AI Sessions, 276 AI Prompts
 
-GPT                      3,767 lines         ███████████████░░░░░░░░░░   60.18 % 
-Opus                     2,464 lines         ██████████░░░░░░░░░░░░░░░   39.36 % 
-Codex-Vscode             26 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
-Sonnet                   3 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+GPT                      3,905 lines         ████████████████░░░░░░░░░   64.38 % 
+Opus                     2,135 lines         █████████░░░░░░░░░░░░░░░░   35.20 % 
+Codex-Vscode             26 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 Codex-Exec               0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,046 characters per prompt
+📝 Concise Prompter — average 442 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 15/12/2026 16:51:28 UTC
+ Last Updated on 16/12/2026 16:46:56 UTC
 <!--END_SECTION:waka-->
