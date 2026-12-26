@@ -16,9 +16,9 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-973%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-980%20hrs%2051%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-788%20hrs%2049%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-796%20hrs%2047%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -61,46 +61,46 @@ Sunday                   449 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               20 hrs 13 mins      █████████░░░░░░░░░░░░░░░░   36.55 % 
-Markdown                 13 hrs 50 mins      ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
-JavaScript               10 hrs 41 mins      █████░░░░░░░░░░░░░░░░░░░░   19.32 % 
-Other                    6 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.19 % 
-Swift                    2 hrs 45 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
+TypeScript               20 hrs 50 mins      ████████░░░░░░░░░░░░░░░░░   32.97 % 
+Markdown                 14 hrs 19 mins      ██████░░░░░░░░░░░░░░░░░░░   22.66 % 
+JavaScript               11 hrs 10 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.69 % 
+Other                    6 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
+Swift                    5 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.11 % 
 
 🔥 Editors: 
-Claude Code              47 hrs 2 mins       █████████████████████░░░░   85.02 % 
-Antigravity Desktop      5 hrs 32 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.01 % 
-Codex Vscode             2 hrs 44 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
-Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Claude Code              53 hrs 27 mins      █████████████████████░░░░   84.55 % 
+Antigravity Desktop      6 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
+Codex Vscode             3 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
+Codex CLI                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 💻 Operating System: 
-Mac                      55 hrs 20 mins      █████████████████████████   100.00 % 
+Mac                      63 hrs 13 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 55 hrs 20 mins (100.0%)
+⏱ AI Coding Time: 63 hrs 13 mins (100.0%)
 
-✍️ 9,113 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 11,620 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 29,219,123 Input Tokens, 5,845,310 Output Tokens
+🔤 36,751,888 Input Tokens, 7,112,277 Output Tokens
 
-💵 $658.96 Estimated AI Cost This Week
+💵 $761.00 Estimated AI Cost This Week
 
-🧠 67 AI Sessions, 466 AI Prompts
+🧠 76 AI Sessions, 629 AI Prompts
 
-Opus                     7,076 lines         ███████████████████░░░░░░   75.42 % 
-GPT                      2,306 lines         ██████░░░░░░░░░░░░░░░░░░░   24.58 % 
+Opus                     9,920 lines         ████████████████████░░░░░   80.04 % 
+GPT                      2,474 lines         █████░░░░░░░░░░░░░░░░░░░░   19.96 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,106 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📚 Verbose Prompter — average 1,859 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 25/12/2026 16:46:40 UTC
+ Last Updated on 26/12/2026 16:46:31 UTC
 <!--END_SECTION:waka-->
